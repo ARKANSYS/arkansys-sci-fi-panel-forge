@@ -42,3 +42,15 @@ Generate style-matched 3D isometric **Big & Small Stackable Crates**, **Security
 ```bash
 python3 prop_forge.py
 ```
+
+---
+
+## Included Companion Tool: ARKANSYS Sci-Fi Prop Forge
+
+Generate style-matched 3D isometric **Big & Small Stackable Crates**, **Security Bollards**, **Industrial Railings**, and **Construction Rigs** using any exported panel texture.
+
+![ARKANSYS Prop Forge Preview](assets/preview_crate.png)
+
+```bash
+python3 prop_forge.py
+```
