@@ -18,3 +18,15 @@ python3 panel_forge.py
 
 ## About ARKANSYS PTY LTD
 Engineered in Melbourne, Australia by **ARKANSYS PTY LTD** (`ACN: 701 650 795`) — Sovereign Deterministic Systems & Low-Latency Infrastructure (`https://arkansys.dev`).
+
+---
+
+## Included Companion Tool: ARKANSYS Sci-Fi Prop Forge
+
+Generate style-matched 3D isometric **Big & Small Stackable Crates**, **Security Bollards**, **Industrial Railings**, and **Construction Rigs** using any exported panel texture.
+
+![ARKANSYS Prop Forge Preview](assets/preview_crate.png)
+
+```bash
+python3 prop_forge.py
+```
